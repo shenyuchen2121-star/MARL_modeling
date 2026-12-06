@@ -1,0 +1,15 @@
+{
+  "game": "standard",
+  "interested_role": "investor",
+  "initialization": "role_specific",
+  "hidden": 16,
+  "a2c_weight": 3.0,
+  "critic_weight": 0.5,
+  "scalar_weight": 0.025,
+  "network_weight": 0.1,
+  "epochs": 500,
+  "learning_rate": 0.01,
+  "rollouts": 30,
+  "initialization_seed": 20261002,
+  "detach_baseline_in_a2c": true
+}
