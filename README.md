@@ -1,5 +1,5 @@
 # Agentic AI for interactive phenotyping of trust game behaviors
-This repository provides the analysis code, an interactive trust game, and a narrated animation for a manuscript named *Agentic AI for interactive phenotyping of trust game behaviors*. The study uses multi-agent reinforcement learning to examine how people adjust their investments and repayments over repeated exchanges.
+This repository provides the analysis code, two interactive trust game softwares, and two narrated animations for a manuscript named *Agentic AI for interactive phenotyping of trust game behaviors*. The study uses multi-agent reinforcement learning to examine how people adjust their investments and repayments over repeated exchanges.
 
 **Code.** The `python_code` folder contains one Python script for each of the five main figures and seven supplementary figures. The scripts fit investor and trustee models, compute the neural and behavioral indices, and plot the results. The public M18 data are included. Analyses using other participant records require separate access to those data. [Browse the code and setup instructions](https://github.com/shenyuchen2121-star/MARL_modeling/tree/main/python_code)
 
